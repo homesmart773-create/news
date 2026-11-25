@@ -1,378 +1,383 @@
 {
-  "generated_at": "2026-11-24 15:09:07 UTC+09:00",
-  "date": "2026-11-24",
-  "last_trading_day": "2026-11-24",
+  "generated_at": "2026-11-25 13:56:06 UTC+09:00",
+  "date": "2026-11-25",
+  "last_trading_day": "2026-11-25",
   "weekend_note": "",
   "news": {
     "politics": [
       {
-        "title": "이 대통령 \"주식시장 주주 중심으로 재편돼야\" 자본시장 개혁 강조",
-        "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82703",
-        "src": "newsfc.co.kr"
+        "title": "MB, 내달 2일 나경원 주도 연구단체 간담회 참석…의원들과 오찬",
+        "url": "https://www.yna.co.kr/view/AKR20261125101900001?input=1195m",
+        "src": "yna.co.kr"
       },
       {
-        "title": "젠슨 황 복귀에 중 관영매체 맹공…“미국의 마녀사냥, 엉터리 희극 반...",
-        "url": "https://www.hani.co.kr/arti/international/china/1288842.html",
-        "src": "hani.co.kr"
+        "title": "[신간] '시그널 코리아 2027' 트렌드 너머 미래의 징후를 읽다",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2023203",
+        "src": "m-i.kr"
       },
       {
-        "title": "진교훈 강서구청장, 기초행정대상 수상…수출 업무협약 115건",
-        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761568",
-        "src": "gukjenews.com"
+        "title": "샤힌프로젝트 준공 기념식 세리머니",
+        "url": "https://www.yna.co.kr/view/PYH20261125103500013?input=1196m",
+        "src": "yna.co.kr"
       },
       {
-        "title": "오세훈 “국무회의서 또 발언 기회 못 얻어…특검·대법원장 탄핵 막아...",
-        "url": "https://www.sedaily.com/article/20118278?ref=naver",
-        "src": "sedaily.com"
+        "title": "김윤덕·정동영 전 장관과 조지훈 시장, 한뜻으로 이뤄낸 전주 도심융합...",
+        "url": "http://www.metroseoul.co.kr/article/20261125500211",
+        "src": "metroseoul.co.kr"
       },
       {
-        "title": "“아직도 비싸다”…2300조 사라지며 날벼락 맞은 中 AI, ‘경고’ 나온...",
-        "url": "https://www.sedaily.com/article/20118280?ref=naver",
-        "src": "sedaily.com"
+        "title": "축사하는 김정관 산업통상부 장관",
+        "url": "https://www.yna.co.kr/view/PYH20261125103800013?input=1196m",
+        "src": "yna.co.kr"
       },
       {
-        "title": "정청래, 김민석 향해 \"신천지 폭탄에 당 초토화...해당 행위\"",
-        "url": "https://www.ytn.co.kr/_ln/0101_202611241507423023",
-        "src": "ytn.co.kr"
+        "title": "샤힌프로젝트 준공 기념식, 축사하는 김정관 장관",
+        "url": "https://www.yna.co.kr/view/PYH20261125103900013?input=1196m",
+        "src": "yna.co.kr"
       },
       {
-        "title": "장동혁, 한동훈 복당 선 긋기…“보수 궤멸 중심”",
-        "url": "https://www.etoday.co.kr/news/view/2652324",
-        "src": "etoday.co.kr"
+        "title": "'불법 정치자금' 전광훈 공소청 출석…\"몰랐다\"",
+        "url": "http://www.yonhapnewstv.co.kr/news/MYH20261125135213AmX",
+        "src": "yonhapnewstv.co.kr"
       },
       {
-        "title": "[미국 중간선거 여론조사 분석] D-2. 보수 폭스뉴스도 민주당 9%p 우위…...",
-        "url": "https://www.ilemonde.com/news/articleView.html?idxno=30913",
-        "src": "ilemonde.com"
+        "title": "양대노총 \"법정 정년 65세 연장 입법 연내 완료해야\"",
+        "url": "https://www.kado.net/news/articleView.html?idxno=2087164",
+        "src": "kado.net"
       },
       {
-        "title": "[북살롱] 국가는 왜 위험해지는가…윤비 교수의 《위험한 국가의 위대한...",
-        "url": "https://www.ilemonde.com/news/articleView.html?idxno=30911",
-        "src": "ilemonde.com"
+        "title": "축사하는 김정관 산업통상부 장관",
+        "url": "https://www.yna.co.kr/view/PYH20261125103600013?input=1196m",
+        "src": "yna.co.kr"
       }
     ],
     "economy": [
       {
-        "title": "하남스프운동본부, 130여명의 학부모와 시민과 '스마트폰프리' 캠페인",
-        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=886641",
-        "src": "hansbiz.co.kr"
+        "title": "3만 인파 몰린 구미 '문화로', 원도심 상권 부활 신호탄 쐈다",
+        "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313027",
+        "src": "thebk.co.kr"
       },
       {
-        "title": "비트코인 7년여 만에 최악의 수익 지표…과거 바닥 신호에도 추가 하락...",
-        "url": "http://coinreaders.com/272926",
-        "src": "coinreaders.com"
+        "title": "[프로필] 허주홍 GS칼텍스 C&L본부장 부사장",
+        "url": "https://zdnet.co.kr/view/?no=20261125135339",
+        "src": "zdnet.co.kr"
       },
       {
-        "title": "韓총리 \"AI가 시험 못 풀도록 방안 강구…과거 국가시험도 철저 조사\"",
-        "url": "https://www.ajunews.com/view/20261124150015410",
-        "src": "ajunews.com"
+        "title": "부동산 대신 주식 권했던 중국…증시 하락에 정책 차질",
+        "url": "https://www.hankyung.com/article/202611258605i",
+        "src": "hankyung.com"
       },
       {
-        "title": "젠슨 황 한 명에 들썩인 세계…“실패하기엔 너무 큰 존재됐다”",
-        "url": "https://www.hani.co.kr/arti/international/america/1288841.html",
-        "src": "hani.co.kr"
+        "title": "김원기 의정부시장, 정부에 산업. 교통 현안 지원 건의 ... 자족도시 기...",
+        "url": "http://www.metroseoul.co.kr/article/20261125500188",
+        "src": "metroseoul.co.kr"
       },
       {
-        "title": "경남창조경제혁신센터, 동부권 창업지원거점 2027년 입주기업 15개사 모...",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=587648",
-        "src": "newsgn.com"
+        "title": "최주만 전주시의회 의장, 자립준비청년 목소리 하나하나 챙긴다",
+        "url": "http://www.metroseoul.co.kr/article/20261125500217",
+        "src": "metroseoul.co.kr"
       },
       {
-        "title": "강석주 통영시장, 제248회 시의회 제2차 정례회 시정 연설",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=587689",
-        "src": "newsgn.com"
+        "title": "iM뱅크, 한국부동산원 주거래은행 맡는다··· 기관금융 기반 확대",
+        "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308161",
+        "src": "greenpostkorea.co.kr"
       },
       {
-        "title": "코웨이 '비렉스' 차별화 전략···침대 넘어 수면까지",
-        "url": "http://www.finomy.com/news/articleView.html?idxno=267582",
-        "src": "finomy.com"
+        "title": "원전 공론화 첫 공개행사, 토론 대신 설명회...전력수급 해법 시각차",
+        "url": "https://www.m-economynews.com/news/article.html?no=73569",
+        "src": "m-economynews.com"
       },
       {
-        "title": "iM뱅크, 증권 연계 전략 통했다···텐텐통장 잔액 5.2배 증가",
-        "url": "http://www.finomy.com/news/articleView.html?idxno=267749",
-        "src": "finomy.com"
+        "title": "NH농협은행, 서영암농협과 'NH포인트 쿠폰' 활용 지역상생 시범사업 실...",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=125594",
+        "src": "delighti.co.kr"
       },
       {
-        "title": "[2027 한국경제 전망] 내년 기준금리 상단 3.5%...11월엔 안 좋은 주식시...",
-        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=302833",
-        "src": "financialpost.co.kr"
+        "title": "김포시, 내년 예산 1조8천482억 편성… 철도망 확충·민생경제에 방점",
+        "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042092",
+        "src": "kihoilbo.co.kr"
       }
     ],
     "society": [
       {
-        "title": "강북구,'2026년 강북 미래교육 겨울방학 과학캠프' 참가자 모집",
-        "url": "https://www.cnbizm.com/news/articleView.html?idxno=322469",
-        "src": "cnbizm.com"
+        "title": "‘역대 최대’ 실적 이끈 허서홍 GS리테일 대표, 사장 승진",
+        "url": "https://economist.co.kr/article/view/ecn202611250030",
+        "src": "economist.co.kr"
       },
       {
-        "title": "남양유업, 내부통제 손질에 ESG 등급 반등…“경영 투명성 지속해서 높...",
-        "url": "https://www.donga.com/news/Economy/article/all/20261124/135081217/1",
-        "src": "donga.com"
+        "title": "李 “가정폭력, 피해자가 처벌 원치 않아도 처벌 추진”",
+        "url": "https://www.kmib.co.kr/article/20261125500588",
+        "src": "kmib.co.kr"
       },
       {
-        "title": "진교훈 강서구청장, 기초행정대상 수상…수출 업무협약 115건",
-        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761568",
-        "src": "gukjenews.com"
+        "title": "지역 경제 살리는 따뜻한 동행...새마·광영장학회, 광양사랑상품권 136...",
+        "url": "https://www.nspna.com/news/?mode=view&newsid=837700",
+        "src": "nspna.com"
       },
       {
-        "title": "권익위, 수능 부정행위 포상금 최대 5억…공범 신고땐 처벌 감경도",
-        "url": "http://www.metroseoul.co.kr/article/20261124500386",
-        "src": "metroseoul.co.kr"
+        "title": "대동, ESG 평가 2년 연속 통합 A등급 획득…\"글로벌 환경 규제에 선제적...",
+        "url": "https://www.imaeil.com/page/view/2026112510292607147",
+        "src": "imaeil.com"
       },
       {
-        "title": "샥즈, '잇섭 기부 캠페인' 동참…서울대어린이병원에 1442만원 상당 기탁",
-        "url": "https://www.cstimes.com/news/articleView.html?idxno=729184",
-        "src": "cstimes.com"
+        "title": "김포시, 내년 예산 1조8천482억 편성… 철도망 확충·민생경제에 방점",
+        "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042092",
+        "src": "kihoilbo.co.kr"
       },
       {
-        "title": "강석주 통영시장, 제248회 시의회 제2차 정례회 시정 연설",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=587689",
-        "src": "newsgn.com"
+        "title": "원전 공론화 첫 공개행사, 토론 대신 설명회...전력수급 해법 시각차",
+        "url": "https://www.m-economynews.com/news/article.html?no=73569",
+        "src": "m-economynews.com"
       },
       {
-        "title": "\"나도 소중하고 친구도 소중해요\"…충북대병원, 아동권리 존중 교육",
-        "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=363559",
-        "src": "ccreview.co.kr"
+        "title": "iM뱅크, 한국부동산원 주거래은행 맡는다··· 기관금융 기반 확대",
+        "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308161",
+        "src": "greenpostkorea.co.kr"
       },
       {
-        "title": "강북구, 겨울방학 과학캠프 참가자 모집…AI·드론 미래기술 체험",
-        "url": "https://news.tf.co.kr/read/life/2392756.htm",
-        "src": "news.tf.co.kr"
+        "title": "모험가와 함께 모은 뜻깊은 나눔…펄어비스, 인도네시아 재난 피해 학교...",
+        "url": "https://www.gameshot.net/common/con_view.php?code=GA6b06657a08d74",
+        "src": "gameshot.net"
       },
       {
-        "title": "\"신세계백화점 폭파\" 간 큰 팩스 협박범…잡고 보니 울산 중학생",
-        "url": "https://www.jasm.co.kr/news/view/326341/?sc=Naver",
-        "src": "jasm.co.kr"
+        "title": "한국여성벤처협회 대구경북지회 창립 19주년…모범 여성벤처기업인 9명...",
+        "url": "https://www.imaeil.com/page/view/2026112512381871807",
+        "src": "imaeil.com"
       }
     ],
     "culture": [
       {
-        "title": "웨어러블 로봇부터 드론 스테이션까지…민간 혁신기술, 軍 전투력·병영...",
-        "url": "https://www.fnnews.com/news/202611241436318387",
-        "src": "fnnews.com"
+        "title": "민형배 전남광주시장 \"반도체 팹 건설인력 1만호 공공임대 필요\"",
+        "url": "https://biz.sbs.co.kr/article_hub/20000348802?division=NAVER",
+        "src": "biz.sbs.co.kr"
       },
       {
-        "title": "12울 3일 국가주권의날 국가기념일 지정...공휴일 여부는?",
-        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761536",
-        "src": "gukjenews.com"
+        "title": "'오늘 광남' 11월 25일 카드뉴스",
+        "url": "http://www.gjdream.com/news/articleView.html?idxno=674650",
+        "src": "gjdream.com"
       },
       {
-        "title": "'통영 평생교육 한마당 & 제4회 BOOK통통축제' 성료",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=587690",
-        "src": "newsgn.com"
+        "title": "서산시, 2027년 맞춤형복지 강화…AI 고독사 예방·긴급생계비 우선 지급",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=730488",
+        "src": "newstnt.com"
       },
       {
-        "title": "대웅제약·DNC 에스테틱스, 의료진 대상 맞춤형 복합시술 교육 진행",
-        "url": "https://www.cnbizm.com/news/articleView.html?idxno=322473",
-        "src": "cnbizm.com"
+        "title": "해양환경공단, ‘성평등 조직문화’ 장관상…2030년 여성 관리자 13% 목...",
+        "url": "https://www.dailyt.co.kr/newsView/dlt202611250035",
+        "src": "dailyt.co.kr"
       },
       {
-        "title": "밀양시, 연말 맞아 두 번째 '리딩파티' 개최",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=587653",
-        "src": "newsgn.com"
+        "title": "지역 경제 살리는 따뜻한 동행...새마·광영장학회, 광양사랑상품권 136...",
+        "url": "https://www.nspna.com/news/?mode=view&newsid=837700",
+        "src": "nspna.com"
       },
       {
-        "title": "광진구의회, 제297회 제2차 정례회 개회",
-        "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160287387607853",
-        "src": "siminilbo.co.kr"
+        "title": "김포시, 내년 예산 1조8천482억 편성… 철도망 확충·민생경제에 방점",
+        "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042092",
+        "src": "kihoilbo.co.kr"
       },
       {
-        "title": "NH농협캐피탈, 여의도 원센티널로 본사 이전",
-        "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=6&item=&no=102400",
-        "src": "weeklytrade.co.kr"
+        "title": "김포 오일장 페스타 '5일장이 예술장터로'",
+        "url": "http://news.lghellovision.net/news/articleView.html?idxno=563674",
+        "src": "news.lghellovision.net"
       },
       {
-        "title": "현대건설, 8개월간 청소년 진로·학습 지원…꿈키움 멘토링 12기 수료",
-        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=140638",
-        "src": "e-science.co.kr"
+        "title": "대구 남구, 28일 '청학동 김봉곤 훈장과 함께하는 고전이야기' 인문학 강...",
+        "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4120795",
+        "src": "news.bbsi.co.kr"
       },
       {
-        "title": "한샘, '본마을빌라모자원'에 다목적 공유공간 조성…\"어머니에 위로·아...",
-        "url": "http://www.bizwnews.com/news/articleView.html?idxno=152887",
-        "src": "bizwnews.com"
+        "title": "3만 인파 몰린 구미 '문화로', 원도심 상권 부활 신호탄 쐈다",
+        "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313027",
+        "src": "thebk.co.kr"
       }
     ],
     "world": [
       {
-        "title": "엔씨 '리니지 클래식', 시즌2로 세계관 확장…12월 2일 '트리아' 업데이...",
-        "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=92580",
-        "src": "worktoday.co.kr"
+        "title": "[단독] 한국와서 사가던 '마르디 메크르디'…중국 진출 '승부수'",
+        "url": "https://www.hankyung.com/article/202611247421i",
+        "src": "hankyung.com"
       },
       {
-        "title": "팬오션, LACP 국제 어워즈 금상⋯ESG 소통 역량 인정",
-        "url": "https://www.etoday.co.kr/news/view/2652329",
-        "src": "etoday.co.kr"
+        "title": "세계 양자기술 한자리에…인천 송도서 국제전시회",
+        "url": "https://news.skbroadband.com/news/articleView.html?idxno=244203",
+        "src": "news.skbroadband.com"
       },
       {
-        "title": "한국 성별확정의료의 다학제 모델…세계 학술무대서 공유",
-        "url": "https://www.medipana.com/news/articleView.html?idxno=422528",
-        "src": "medipana.com"
+        "title": "[신간] '시그널 코리아 2027' 트렌드 너머 미래의 징후를 읽다",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2023203",
+        "src": "m-i.kr"
       },
       {
-        "title": "송전선로부터 ESS까지…포스코, AI 데이터센터 공략",
-        "url": "http://www.4th.kr/news/articleView.html?idxno=2122577",
-        "src": "4th.kr"
+        "title": "넷마블, '신의 탑: 새로운 세계' FUG 등급 신규 동료 업데이트",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=218587",
+        "src": "srtimes.kr"
       },
       {
-        "title": "이 대통령 \"주식시장 주주 중심으로 재편돼야\" 자본시장 개혁 강조",
-        "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82703",
-        "src": "newsfc.co.kr"
+        "title": "삼성생명·화재 대표 3년 더…조직안정 방점",
+        "url": "https://news.dealsitetv.com/articles/179137",
+        "src": "news.dealsitetv.com"
       },
       {
-        "title": "젠슨 황 한 명에 들썩인 세계…“실패하기엔 너무 큰 존재됐다”",
-        "url": "https://www.hani.co.kr/arti/international/america/1288841.html",
-        "src": "hani.co.kr"
+        "title": "LS에코에너지, 희토류 양산 초읽기…美中 반도체 갈등이 수혜로",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679652",
+        "src": "bloter.net"
       },
       {
-        "title": "중국산 자석 없이 무기 만든다…美 공급망 규제 강화에 한국 주목",
-        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717771",
-        "src": "digitaltoday.co.kr"
+        "title": "클라우데라, 데이터·AI 주권 지원하는 '디지털 소버리니티' 제시",
+        "url": "https://www.hellot.net/news/article.html?no=116602",
+        "src": "hellot.net"
       },
       {
-        "title": "美 법무부, 北 바이낸스 해킹 자금 중 1.5조원 규모 USDC 몰수 청구",
-        "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90146",
-        "src": "industrynews.co.kr"
+        "title": "11월 지구촌 밤하늘 밝힌 슈퍼문 [현장영상]",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8722177&ref=A",
+        "src": "news.kbs.co.kr"
+      },
+      {
+        "title": "3만 인파 몰린 구미 '문화로', 원도심 상권 부활 신호탄 쐈다",
+        "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313027",
+        "src": "thebk.co.kr"
       }
     ],
     "technology": [
       {
-        "title": "인천공항세관, 마약 ‘일명 좀비담배’ 에토미데이트 밀반입자 구속 송...",
-        "url": "http://www.breaknews.com/1253489",
+        "title": "국립창원대, 도심융합특구 후보지 선정에 산학연 협력 확대",
+        "url": "http://www.breaknews.com/1253801",
         "src": "breaknews.com"
       },
       {
-        "title": "경북도, 첨단 인재 4만2천 명 시작 인재 육성 팔걷었다",
-        "url": "http://www.breaknews.com/1253473",
-        "src": "breaknews.com"
+        "title": "제1편 │ 베트남 AI 시장은 어디에서 시작됐나?",
+        "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323714",
+        "src": "klnews.co.kr"
       },
       {
-        "title": "지난 40년 민주화운동엔 자유민주주의가 없었다!…\"이제 고백하고 참회...",
-        "url": "http://www.breaknews.com/1253419",
-        "src": "breaknews.com"
-      },
-      {
-        "title": "2028년 총선은 정치적 분기점…\"국민의힘, 정권 대신할 준비된 야당 돼...",
-        "url": "http://www.breaknews.com/1253417",
-        "src": "breaknews.com"
-      },
-      {
-        "title": "The end of lives defined by rankings (KOR)",
-        "url": "https://www.koreajoongangdaily.com/bilingual-news/the-end-of-lives-defined-by-rankings-kor/12987271",
+        "title": "Jensen Huang’s return and the price of being irreplaceable (KOR)",
+        "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606",
         "src": "koreajoongangdaily.com"
       },
       {
-        "title": "장동혁 국민의힘 대표 “조희대 대법원장 탄핵 자폭·탈옥 탄핵”",
-        "url": "http://www.breaknews.com/1253324",
+        "title": "A nation’s future has no term limit (KOR)",
+        "url": "https://www.koreajoongangdaily.com/bilingual-news/a-nations-future-has-no-term-limit-kor/12989506",
+        "src": "koreajoongangdaily.com"
+      },
+      {
+        "title": "장동혁 국민의힘 대표 “개각 아닌 개악, 공소취소 특명 끝판왕”",
+        "url": "http://www.breaknews.com/1253707",
         "src": "breaknews.com"
       },
       {
-        "title": "무너진 공정과 시험대의 비극, 정치는 무엇을 했나?",
-        "url": "http://www.breaknews.com/1253068",
+        "title": "[우리품의 아프리카인](62) \"낯선 한국서 수술…따뜻한 배려에 감동\"",
+        "url": "https://www.yna.co.kr/view/AKR20261120149400898?input=1195m",
+        "src": "yna.co.kr"
+      },
+      {
+        "title": "서천군, 2027년 예산안 6911억 원 편성 '지방채 300억 발행'",
+        "url": "http://www.breaknews.com/1253662",
         "src": "breaknews.com"
       },
       {
-        "title": "다수 의석은 무제한 권력 아냐…민주당 국회 운영 300가지 문제",
-        "url": "http://www.breaknews.com/1253062",
+        "title": "핵융합연, \"컴퓨터 속 ‘가상 KSTAR’로 핵융합 설계 앞당긴다\"",
+        "url": "http://www.breaknews.com/1253535",
         "src": "breaknews.com"
       },
       {
-        "title": "전남광주특별시, 왕우렁이 벼 피해 막기…1만 5천943ha ‘논 깊이갈이’",
-        "url": "http://www.breaknews.com/1252933",
+        "title": "동아마이스터고, 대학 연계 실무교육 성과 지역 산업 인재 양성 결실",
+        "url": "http://www.breaknews.com/1253558",
         "src": "breaknews.com"
       }
     ],
     "entertainment": [
       {
-        "title": "일타강사 이지영, 한곳에 정착 못 하는 이유-집이 여러 채",
-        "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=95837",
-        "src": "mediafine.co.kr"
+        "title": "[단독] 한국와서 사가던 '마르디 메크르디'…중국 진출 '승부수'",
+        "url": "https://www.hankyung.com/article/202611247421i",
+        "src": "hankyung.com"
       },
       {
-        "title": "조진웅 옹호 선 그은 tvN... '두번째 시그널' 무전기 포스터 공개, 12월 ...",
-        "url": "https://www.insight.co.kr/news/583398",
-        "src": "insight.co.kr"
+        "title": "박명수 “치킨집 창업, 신중해야”",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202611250227",
+        "src": "bntnews.co.kr"
       },
       {
-        "title": "\"연애 쉰 적 없어\" 김새롬, 이혼 10년 만 재혼…과거 발언 재조명 [종합...",
-        "url": "http://enews.imbc.com/News/RetrieveNewsInfo/525847",
-        "src": "enews.imbc.com"
-      },
-      {
-        "title": "공항서 아이돌 접근 여성 밀친 '과잉경호 논란' 남성 고발돼",
-        "url": "https://www.yna.co.kr/view/AKR20261124115000065?input=1195m",
-        "src": "yna.co.kr"
-      },
-      {
-        "title": "반포엔 ‘욘사마’가 산다…배용준♥박수진, 韓 거주 중",
-        "url": "https://sports.khan.co.kr/article/202611241505003?pt=nv",
-        "src": "sports.khan.co.kr"
-      },
-      {
-        "title": "여성 '확' 밀치고 내동댕이…라이즈 과잉경호 논란, 결국 고발로",
-        "url": "https://www.tenasia.co.kr/article/2026112469424",
+        "title": "트와이스 나연, 신동엽·성시경과 MC 호흡…40주년 맞은 'KBS 연예대상' ...",
+        "url": "https://www.tenasia.co.kr/article/2026112593904",
         "src": "tenasia.co.kr"
       },
       {
-        "title": "\"내 결혼식에 입으려고\" '재혼' 김새롬, 보름 전 비즈 드레스 공개..스포...",
-        "url": "http://www.osen.co.kr/article/G1112914205",
-        "src": "osen.co.kr"
+        "title": "[자막뉴스] 숨진 정치인 옆에 왜 리트 만점자가…? \"사이버 부관참시\" \"...",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862587&plink=ORI&cooper=NAVER",
+        "src": "news.sbs.co.kr"
       },
       {
-        "title": "꽃다발 들고 활짝 웃은 김새롬…사진 공개하며 재혼 발표",
-        "url": "https://www.ajunews.com/view/20261124144823355",
-        "src": "ajunews.com"
+        "title": "'불법촬영 실형' 뱃사공, 출소 후 낸 앨범 7곡 '청소년유해매체' 지정",
+        "url": "http://www.stoo.com/article.php?aid=110078336075",
+        "src": "stoo.com"
       },
       {
-        "title": "배용준♥박수진, 하와이 생활 4년 만에 마침표…두 자녀와 '한국 정착'",
-        "url": "https://www.xportsnews.com/article/2222429",
-        "src": "xportsnews.com"
+        "title": "'연기파 부부' 진선규❤️박보경, 문화연예대상 빛낸 '사랑꾼 부부' [K직...",
+        "url": "http://www.starnewsk.com/news/articleView.html?idxno=61377",
+        "src": "starnewsk.com"
+      },
+      {
+        "title": "[공식]신동엽·성시경·나연, '40주년' KBS 연예대상 MC 합류",
+        "url": "https://www.starnewskorea.com/broadcast-show/2026/11/25/2026112513390840682",
+        "src": "starnewskorea.com"
+      },
+      {
+        "title": "정준하 정형돈 ‘장사’ 열심일 때, 박명수 “연예인도 돈 벌이 걱정에...",
+        "url": "https://www.newsen.com/news_view.php?uid=202611251343032110",
+        "src": "newsen.com"
+      },
+      {
+        "title": "50세 야노시호, 미모 관리에 진심…운석 가루 가격에 ‘깜짝’ (편스토...",
+        "url": "https://www.mk.co.kr/article/12218005",
+        "src": "mk.co.kr"
       }
     ],
     "sports": [
       {
-        "title": "하남스프운동본부, 130여명의 학부모와 시민과 '스마트폰프리' 캠페인",
-        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=886641",
-        "src": "hansbiz.co.kr"
+        "title": "“VAR은 도대체 뭘 했나, 빼앗긴 승점 3점은 어디 있나”…‘퇴장 사후...",
+        "url": "https://isplus.com/article/view/isp202611250082",
+        "src": "isplus.com"
       },
       {
-        "title": "바다이브, '머메이드 공연반' 1기 공식 런칭…일반·주니어·시니어 트레...",
-        "url": "http://www.interview365.com/news/articleView.html?idxno=112412",
-        "src": "interview365.com"
+        "title": "2027 충청 U대회 조직위·FISU, 마케팅 전략 점검…스폰서십·공식 상품...",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761874",
+        "src": "gukjenews.com"
       },
       {
-        "title": "'은중과 상연' 박지현→'하이퍼나이프', 美 에미상 수상 불발",
-        "url": "http://www.stoo.com/article.php?aid=110060780735",
-        "src": "stoo.com"
+        "title": "대한체육회, 지방 이전 논의에 신중론…\"서울 본부 핵심 기능 유지해야...",
+        "url": "https://www.news1.kr/sports/general-sport/6365591",
+        "src": "news1.kr"
       },
       {
-        "title": "'운동만큼 쉴 때도 제대로'…회복에 지갑 여는 소비자",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=03388246645649000&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "src": "edaily.co.kr"
+        "title": "경쟁 대신 상생, 조한경 슈퍼조이 대표가 그리는 게임산업 [SQ인터뷰]",
+        "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501039",
+        "src": "newsq.co.kr"
       },
       {
-        "title": "[기자의 눈] 스포츠 마케팅의 빛과 그림자…선수 리스크도 기업 책임이...",
-        "url": "https://www.ekn.kr/web/view.php?key=20261124027533811",
-        "src": "ekn.kr"
+        "title": "빅뱅, '기립' KBS 부적격 판정",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16285830",
+        "src": "topstarnews.net"
       },
       {
-        "title": "러닝 끝 마라토너 홀린 한우 육포 시식회",
-        "url": "https://cooknchefnews.com/news/view/1065578238919639",
-        "src": "cooknchefnews.com"
-      },
-      {
-        "title": "[진주 24시] 진주시, 내년 예산안 1조9424억원…미래성장·민생안정 집중",
-        "url": "https://www.sisajournal.com/news/articleView.html?idxno=395047",
-        "src": "sisajournal.com"
-      },
-      {
-        "title": "'양신' 양준혁, 자선야구대회 취소에 씁쓸한 심경…\"강행까지 끝까지 고...",
-        "url": "https://mhnse.com/news/articleView.html?idxno=1708835",
-        "src": "mhnse.com"
-      },
-      {
-        "title": "인천시의회 \"문학경기장 일대에 복합 돔구장 유치\" 결의",
-        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008861124&plink=ORI&cooper=NAVER",
+        "title": "'스포츠베팅 최대 300% 수익'…조직폭력배 결탁 다단계 사기단 검거",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862812&plink=ORI&cooper=NAVER",
         "src": "news.sbs.co.kr"
+      },
+      {
+        "title": "괴산에 바둑 고수 800명 모인다…'선국암 전국어울림 바둑한마당' 28일 ...",
+        "url": "https://www.jbnews.com/news/articleView.html?idxno=1516866",
+        "src": "jbnews.com"
+      },
+      {
+        "title": "\"성질 거칠다\", \"감정 조절 안 돼\"...'韓 대신 日 귀화 추진' 윤성준, 교...",
+        "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553730142",
+        "src": "sportalkorea.com"
+      },
+      {
+        "title": "크라운구스, 'F1 라스베이거스 그랑프리 2026' 기념…구스이불·호텔침구...",
+        "url": "https://www.mhns.co.kr/news/articleView.html?idxno=770606",
+        "src": "mhns.co.kr"
       }
     ]
   },
