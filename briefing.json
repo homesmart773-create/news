@@ -1,245 +1,225 @@
 {
-  "generated_at": "2026-12-17 11:33:36 UTC+09:00",
-  "date": "2026-12-17",
-  "last_trading_day": "2026-12-17",
+  "generated_at": "2026-12-18 10:32:48 UTC+09:00",
+  "date": "2026-12-18",
+  "last_trading_day": "2026-12-18",
   "weekend_note": "",
   "news": {
     "politics": [
       {
-        "title": "무주군, 철도 이어 고속도로·국도까지 국가계획 반영…광역교통망 확충...",
-        "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820112",
-        "src": "jeollailbo.com"
+        "title": "825조원 써보기도 전에 또 'K-보너스'…민주당은 국민배당, 조국은 \"더 ...",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=332145",
+        "src": "thepublic.kr"
       },
       {
-        "title": "현대차그룹, 홍보라인 대폭 교체⋯커뮤니케이션센터장에 유영석 부사장...",
-        "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603091",
-        "src": "autodaily.co.kr"
+        "title": "영국, 700년 역사 '귀족원' 폐지 추진…버킹엄궁도 이례적 우려 표명",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=852752",
+        "src": "jemin.com"
       },
       {
-        "title": "국립부경대, 글로벌 복합위기 대응 위한 국제학술대회 개최",
-        "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028863",
-        "src": "cnbnews.com"
+        "title": "\"대법원장 탄핵 우려\" 전국 법원 확산…서울 지법들도 판사회의",
+        "url": "https://www.nocutnews.co.kr/news/6623899?utm_source=naver&utm_medium=article&utm_campaign=20261218103000",
+        "src": "nocutnews.co.kr"
       },
       {
-        "title": "[하나님을 지운 공산주의-이상헌의 사상적 여정과 인간해방의 길] ⑪ 주...",
-        "url": "https://www.segye.com/newsView/20261217506452?OutUrl=naver",
-        "src": "segye.com"
+        "title": "국회서 통과된 조희대 탄핵, 민심의 벽에 막혔다...민주당 덮친 '조희대...",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=332142",
+        "src": "thepublic.kr"
       },
       {
-        "title": "권칠승 \"한은 총재와 노조 선 넘었다… 연준도 뉴욕에 없어\"",
-        "url": "https://www.hankookilbo.com/news/article/A2026121710430002814?did=NA",
-        "src": "hankookilbo.com"
+        "title": "[2026 재계 10대 뉴스] 인수·합병에서 사업 재편까지…기업들의 새로운...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751081",
+        "src": "polinews.co.kr"
       },
       {
-        "title": "최종현학술원 \"韓 우주산업, 독자 개발 넘어 국제협력·민간 역량 결집...",
-        "url": "https://www.newspim.com/news/view/20261217000673",
-        "src": "newspim.com"
+        "title": "[이주의 키워드] \"曺 탄핵 반대\" 분신 사망",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=397767",
+        "src": "sisajournal.com"
       },
       {
-        "title": "전북 찾은 조국혁신당 \"與, 무엇 하고 있나…주머니 속 한 표일 뿐인가...",
-        "url": "https://www.newsis.com/view/NISX20261217_0003913027",
-        "src": "newsis.com"
+        "title": "조희대 대법원장 탄핵 반대 12%p↑",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303825",
+        "src": "topstarnews.net"
       },
       {
-        "title": "민주당, 이번엔 한국은행도 압박 … \"지방 이전 반발, 선 넘었다\"",
-        "url": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750153.html",
-        "src": "newdaily.co.kr"
+        "title": "野성일종 \"범여권, 현금 살포 시도 즉각 중단하라…돈으로 민심 사겠다...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450290",
+        "src": "news.einfomax.co.kr"
       },
       {
-        "title": "[박세환의 교실 너머] 교실의 중립은 침묵이 아니다…학생 시국선언이 ...",
-        "url": "https://biz.heraldcorp.com/article/10972537?ref=naver",
-        "src": "biz.heraldcorp.com"
+        "title": "[전격시사] 이주희 더불어민주당 원내대변인 - “탄핵은 헌법이 부여한...",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742482&ref=A",
+        "src": "news.kbs.co.kr"
       }
     ],
     "economy": [
       {
-        "title": "새 옷에 달린 택 제발 힘으로 뜯지 마세요…이걸 몰라서 매번 가위 찾았...",
-        "url": "https://www.wikitree.co.kr/articles/1184032",
-        "src": "wikitree.co.kr"
-      },
-      {
-        "title": "혼돈의 대한민국, 우리에게 필요한 세가지는",
-        "url": "https://www.mk.co.kr/article/12236555",
-        "src": "mk.co.kr"
-      },
-      {
-        "title": "경동나비엔, 구매부터 사후관리까지 한곳에…웹어워드 2관왕",
-        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895368",
-        "src": "hansbiz.co.kr"
-      },
-      {
-        "title": "동네 가게가 지키는 골목…소상공인 사회 기여 가치 연 971조",
-        "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367647",
-        "src": "smedaily.co.kr"
-      },
-      {
-        "title": "무주군 택시요금도 무주사랑카드로 결제…군민 교통 편의 확대",
-        "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820113",
-        "src": "jeollailbo.com"
-      },
-      {
-        "title": "[포토] 면사랑, '컬리푸드페스타 2026'서 다양하게 즐겨보세요",
-        "url": "https://www.ajunews.com/view/20261217112619867",
+        "title": "내년 정책금융 260.5조원…중기 육성·경영난 해소에 58조원",
+        "url": "https://www.ajunews.com/view/20261218090806054",
         "src": "ajunews.com"
       },
       {
-        "title": "사천 하늘길·철길 국가계획 반영…우주항공도시 도약 발판 마련",
-        "url": "https://www.g-enews.com/view.php?ud=202612171007356193765fb7589a_1",
-        "src": "g-enews.com"
+        "title": "李대통령 지지율 31%로 취임 후 '최저'…한준호 임명·조희대 탄핵 여파",
+        "url": "https://www.ajunews.com/view/20261218100640281",
+        "src": "ajunews.com"
       },
       {
-        "title": "고흥군, 내년 예산 1조 445억 원 확정...'군민 1인당 월 15만원'",
-        "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820097",
-        "src": "jeollailbo.com"
+        "title": "서울시, 강원 홍천군과 서울런 업무협약⋯협력 지방정부 9곳으로 확대",
+        "url": "https://www.etoday.co.kr/news/view/2662434",
+        "src": "etoday.co.kr"
       },
       {
-        "title": "GC그룹, 김연근 3개사 대표직 전격 해임…조직문화 쇄신 착수",
-        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895366",
-        "src": "hansbiz.co.kr"
+        "title": "李대통령 지지율 31%·2주째 급락…민주 32%·국힘33%[한국갤럽]",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450291",
+        "src": "news.einfomax.co.kr"
+      },
+      {
+        "title": "[한국갤럽] 李지지율 2주새 9%p 폭락, 31%",
+        "url": "https://www.viewsnnews.com/article?q=240462",
+        "src": "viewsnnews.com"
+      },
+      {
+        "title": "[포토] 서울미디어그룹 심상기 회장, 고려대에 발전기금 33억원 기부",
+        "url": "https://www.ajunews.com/view/20261218102732358",
+        "src": "ajunews.com"
+      },
+      {
+        "title": "안동시, 사회연대경제 청년 일경험 우수기관 선정…특교세 6000만원 확보",
+        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436893",
+        "src": "daily.hankooki.com"
       }
     ],
     "society": [
       {
-        "title": "동네 가게가 지키는 골목…소상공인 사회 기여 가치 연 971조",
-        "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367647",
-        "src": "smedaily.co.kr"
+        "title": "윤석금 웅진그룹 회장, 인재경영 실천 공로로 HDI 인간경영대상 인재교...",
+        "url": "http://www.sisacast.kr/news/articleView.html?idxno=103359",
+        "src": "sisacast.kr"
       },
       {
-        "title": "고흥군, 내년 예산 1조 445억 원 확정...'군민 1인당 월 15만원'",
-        "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820097",
-        "src": "jeollailbo.com"
+        "title": "현대엔지니어링, 임직원과 조성한 사랑나눔기금 2억여원 기부",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127039",
+        "src": "delighti.co.kr"
       },
       {
-        "title": "김해시, 보건복지부 지역복지사업 평가 '3관왕' 달성",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=592762",
-        "src": "newsgn.com"
+        "title": "NH농협생명, '2026 서울사회공헌대전' 사회공헌 부문 서울시장 표창",
+        "url": "http://www.newsdream.kr/news/articleView.html?idxno=124753",
+        "src": "newsdream.kr"
       },
       {
-        "title": "원창단조 이현석 대표와 칠원 운서농공단지 입주기업체협의회, 함안군장...",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=592760",
-        "src": "newsgn.com"
+        "title": "검단구, 정신건강복지센터 문 열어… 주민 마음건강 돌봄체계 강화",
+        "url": "https://www.wikitree.co.kr/articles/1184311",
+        "src": "wikitree.co.kr"
       },
       {
-        "title": "BNK금융, MSCI 2026년 ESG 평가서 최고등급 'AAA' 획득",
-        "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17806",
-        "src": "esgeconomy.com"
+        "title": "안동시, 사회연대경제 청년 일경험 우수기관 선정…특교세 6000만원 확보",
+        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436893",
+        "src": "daily.hankooki.com"
       },
       {
-        "title": "혼돈의 대한민국, 우리에게 필요한 세가지는",
-        "url": "https://www.mk.co.kr/article/12236555",
-        "src": "mk.co.kr"
-      },
-      {
-        "title": "대한적십자사봉사회 함안지구협의회, 취약계층 위한 '사랑의 동지팥죽...",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=592761",
-        "src": "newsgn.com"
-      },
-      {
-        "title": "서울 청년 50만명, 1년 간 유료 AI 공짜로 쓴다",
-        "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322287",
-        "src": "wolyo.co.kr"
-      },
-      {
-        "title": "거창군 마리면지역사회보장협의체 '2026년 제4차 정기회의' 개최",
-        "url": "https://www.newsgn.com/news/articleView.html?idxno=592766",
-        "src": "newsgn.com"
+        "title": "남양유업, 유업계 첫 'K-푸드+ 수출탑' 최우수상…수출 품목 다변화 성...",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142604",
+        "src": "e-science.co.kr"
       }
     ],
     "culture": [
       {
-        "title": "대한항공, 통합 출범 기념식 열고 애틀랜타행 첫 운항...스페셜 리버리...",
-        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56079",
-        "src": "koreareport.co.kr"
+        "title": "옛 교도소 ‘장흥 빠삐용Zip’···‘2026 한국 관광의 별’ 유망 관광...",
+        "url": "https://www.seoul.co.kr/news/publicnews/2026/12/18/20261218500077?wlog_tag3=naver",
+        "src": "seoul.co.kr"
       },
       {
-        "title": "동네 가게가 지키는 골목…소상공인 사회 기여 가치 연 971조",
-        "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367647",
-        "src": "smedaily.co.kr"
+        "title": "가평군복지재단, 2026년 가평군사회복지대상 수상자 3명 시상",
+        "url": "https://www.kmaeil.com/news/articleView.html?idxno=662726",
+        "src": "kmaeil.com"
       },
       {
-        "title": "\"트레이더스발 교통수요 변화 주목\" 김원기 의정부시장, 주변 도로 현장...",
-        "url": "https://www.wikitree.co.kr/articles/1184016",
-        "src": "wikitree.co.kr"
+        "title": "장나라는 XC90, 김혜윤은 EX30…볼보코리아, '굿파트너2'에 차량 지원",
+        "url": "https://www.fnnews.com/news/202612180916099790",
+        "src": "fnnews.com"
       },
       {
-        "title": "속초 ‘모리·노리·어리’, 카톡 이모티콘으로 만난다",
-        "url": "https://www.kwnews.co.kr/article/20261217500428",
-        "src": "kwnews.co.kr"
+        "title": "예술 창작 지원·복지 데이터 하나로 잇는다…아르코·예술인복지재단...",
+        "url": "https://www.dailian.co.kr/news/view/1728962/?sc=Naver",
+        "src": "dailian.co.kr"
       },
       {
-        "title": "고흥군, 내년 예산 1조 445억 원 확정...'군민 1인당 월 15만원'",
-        "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820097",
-        "src": "jeollailbo.com"
+        "title": "종근당, 공정거래 자율준수 프로그램 등급평가 7회 연속 'AA' 등급",
+        "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256153",
+        "src": "nextdaily.co.kr"
       },
       {
-        "title": "포항북부소방서, 청하농공단지 겨울철 화재 예방 협력 강화",
-        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096327",
-        "src": "shinailbo.co.kr"
+        "title": "HMM, 공정거래 자율준수 프로그램 등급평가 'AA' 획득",
+        "url": "https://www.businessplus.kr/news/articleView.html?idxno=121688",
+        "src": "businessplus.kr"
       },
       {
-        "title": "제천시, 시티패스 '한국관광의 샛별' 대상…특교세 10억 확보",
-        "url": "https://www.newstnt.com/news/articleView.html?idxno=734617",
-        "src": "newstnt.com"
-      },
-      {
-        "title": "GC그룹, 김연근 3개사 대표직 전격 해임…조직문화 쇄신 착수",
-        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895366",
-        "src": "hansbiz.co.kr"
-      },
-      {
-        "title": "국립부경대, 글로벌 복합위기 대응 위한 국제학술대회 개최",
-        "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028863",
-        "src": "cnbnews.com"
+        "title": "[건설업계 동향] 삼성물산ㆍDL이앤씨ㆍSK에코플랜트 (12.18)",
+        "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806076",
+        "src": "weeklytoday.com"
       }
     ],
     "world": [
       {
-        "title": "대한항공, 통합 출범 기념식 열고 애틀랜타행 첫 운항...스페셜 리버리...",
-        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56079",
-        "src": "koreareport.co.kr"
+        "title": "CJ올리브영, 美 '글로시 50' 리테일 혁신 부문 선정…뷰티 유통사 유일",
+        "url": "https://www.ajunews.com/view/20261218093233147",
+        "src": "ajunews.com"
       },
       {
-        "title": "석유공사, 베트남 15-1 광구서 원유 발견…해외자원개발 성과",
-        "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028867",
-        "src": "cnbnews.com"
+        "title": "\"다시는 안가\" 다짐했던 물류센터로 출근합니다",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294540&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+        "src": "ohmynews.com"
       },
       {
-        "title": "'코로나 특수에 시총 2조' 유망기업의 몰락…진원생명과학, 39년 만에 상...",
-        "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541360",
-        "src": "apsk.co.kr"
+        "title": "BTS, 세계 6개 도시에 ‘마당’ 문화 심는다…공연장 밖 ‘아미마당’ ...",
+        "url": "https://www.dailian.co.kr/news/view/1728984/?sc=Naver",
+        "src": "dailian.co.kr"
       },
       {
-        "title": "구글, 아동 'AI 무단 적용' FTC 제소에 10억 달러 합의",
-        "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93962",
-        "src": "worktoday.co.kr"
+        "title": "[기업해부 HD현대 ⑧] 조선업 호황과 함께 커지는 과제…산업안전과 원...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=327340",
+        "src": "ppss.kr"
       },
       {
-        "title": "차바이오텍 윤석환 상무, 클래리베이트 '세계 상위 1% 연구자' 선정",
-        "url": "https://www.press9.kr/news/articleView.html?idxno=90389",
-        "src": "press9.kr"
+        "title": "이수만, 'KBS 가요대축제' 직접 등판…A2O 사단 총출동",
+        "url": "https://www.sportschosun.com/entertainment/2026-12-18/202612180100107310008224",
+        "src": "sportschosun.com"
       },
       {
-        "title": "12월 성수기 노린 '어벤져스: 둠스데이', 첫날 스코어 67만이 의미하는...",
-        "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520300",
-        "src": "newsworker.co.kr"
+        "title": "[지상 도슨트]파리의 언덕 위에는 풍차가 있었다",
+        "url": "https://www.mt.co.kr/culture/2026/12/18/2026121709494187650",
+        "src": "mt.co.kr"
       },
       {
-        "title": "현대카드, NOL 제휴 카드 2종 선봬",
-        "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028860",
-        "src": "cnbnews.com"
+        "title": "23. 출가자도 잘못하면 재가신자에게 용서를 구했을까?",
+        "url": "https://www.beopbo.com/news/articleView.html?idxno=339757",
+        "src": "beopbo.com"
       },
       {
-        "title": "[2026 세계시장 성적표⑩]K뷰티 수출 132억달러 눈앞…에이피알 질주·L...",
-        "url": "https://www.mediapen.com/news/view/1145426",
-        "src": "mediapen.com"
-      },
-      {
-        "title": "동서대 소프트웨어융합대학, 서울국제발명전시회 금상 수상",
-        "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028868",
-        "src": "cnbnews.com"
+        "title": "삼성전자 갤럭시 워치, 수면 무호흡 감지율 94%…美 스탠퍼드 의대와 입...",
+        "url": "https://www.socialvalue.kr/news/view/1065576517918641",
+        "src": "socialvalue.kr"
       }
     ],
     "technology": [
+      {
+        "title": "민주당 김민석·한병도, 국정현안·민생법안 처리 입장 밝혀",
+        "url": "http://www.breaknews.com/1261484",
+        "src": "breaknews.com"
+      },
+      {
+        "title": "[Special Interview]딥타임으로 읽는 공존과 순환, 셰자드 다우드가 묻는...",
+        "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49284",
+        "src": "sctoday.co.kr"
+      },
+      {
+        "title": "부산시, 공공기관과 지역인재 채용 확대 및 지역기업 구매·금융 활성화...",
+        "url": "http://www.breaknews.com/1261284",
+        "src": "breaknews.com"
+      },
+      {
+        "title": "포항TP, 동북권 AI·SW 인재 진로·창업 지원 행사 개최",
+        "url": "http://www.breaknews.com/1261190",
+        "src": "breaknews.com"
+      },
       {
         "title": "A publisher’s lies and ethics in the AI age (KOR)",
         "url": "https://www.koreajoongangdaily.com/bilingual-news/a-publishers-lies-and-ethics-in-the-ai-age-kor/13027482",
@@ -264,120 +244,95 @@
         "title": "교과서 속 배추흰나비가 교실로..서울시 '찾아가는 곤충교실' 60학급 모...",
         "url": "http://www.breaknews.com/1260455",
         "src": "breaknews.com"
-      },
-      {
-        "title": "한국교통대, AI 기반 ‘MICA’ 개발…지역 첨단산업 산학협력 탄력",
-        "url": "http://www.breaknews.com/1260249",
-        "src": "breaknews.com"
-      },
-      {
-        "title": "KCC, 과수 전용 페인트 '숲으로트리가드' 농업기술대상 수상",
-        "url": "http://www.breaknews.com/1260192",
-        "src": "breaknews.com"
-      },
-      {
-        "title": "[통신원 리포트] 조혼·테러·디지털 격차에 갇힌 나이지리아 소녀들…...",
-        "url": "https://www.the-today.com/news/articleView.html?idxno=93922",
-        "src": "the-today.com"
-      },
-      {
-        "title": "오명 전 부총리는 한국을 부자국가로 만든 강자...““매사에 감사해야...",
-        "url": "http://www.breaknews.com/1260087",
-        "src": "breaknews.com"
       }
     ],
     "entertainment": [
       {
-        "title": "[공식] 대상 멀어진 유재석, 자리는 지킨다…'2026 KBS 연예대상' 신인상...",
-        "url": "https://www.tenasia.co.kr/article/2026121752214",
+        "title": "김숙부터 전현무까지…KBS 연예대상 트로피 놓고 각축전",
+        "url": "https://www.dailian.co.kr/news/view/1728983/?sc=Naver",
+        "src": "dailian.co.kr"
+      },
+      {
+        "title": "‘천천히 강렬하게’ 2막 열린다…연예계에 뛰어든 송혜교·공유",
+        "url": "https://www.dailian.co.kr/news/view/1728993/?sc=Naver",
+        "src": "dailian.co.kr"
+      },
+      {
+        "title": "드디어 송혜교·공유 차례다…아역들이 이끌었던 '천천히 강렬하게' 오...",
+        "url": "https://www.tenasia.co.kr/article/2026121879544",
         "src": "tenasia.co.kr"
       },
       {
-        "title": "원석 신예‘ 장태연, 티앤아이컬쳐스와 전속계약",
-        "url": "https://sports.khan.co.kr/article/202612171129013?pt=nv",
-        "src": "sports.khan.co.kr"
+        "title": "정지선→데이식스 원필 '산타셰프', 환아 위한 특별한 크리스마스",
+        "url": "https://news.tf.co.kr/read/entertain/2402751.htm",
+        "src": "news.tf.co.kr"
       },
       {
-        "title": "'26일 재혼' 서인영 \"혼인신고 이미 마쳐…더이상 못바꾼다\" 1캐럿 프러...",
-        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025602",
-        "src": "spotvnews.co.kr"
+        "title": "권상우 아들은 뉴욕대→남희석 딸은 서울대·이대 동시 합격…★들 자식...",
+        "url": "http://www.stoo.com/article.php?aid=110428294183",
+        "src": "stoo.com"
       },
       {
-        "title": "‘26일 결혼식’ 서인영 이미 유부녀였다 “결혼 발표 후 혼인신고” (...",
-        "url": "https://www.newsen.com/news_view.php?uid=202612171127192410",
-        "src": "newsen.com"
-      },
-      {
-        "title": "'만성 두드러기' 한승연, 촬영 가능하냐는 관계자 말에 울컥…\"원해서 ...",
-        "url": "http://www.osen.co.kr/article/G1112924494",
-        "src": "osen.co.kr"
-      },
-      {
-        "title": "'해리 포터' 新 삼총사 한자리에..\"다니엘 래드클리프 직접 만나 응원\"",
-        "url": "https://www.starnewskorea.com/movie/2026/12/17/2026121711110646552",
-        "src": "starnewskorea.com"
-      },
-      {
-        "title": "이때 임신 중이었다고?...'비연예인♥'이하늬, 자기 관리 끝판왕 촬영 비...",
-        "url": "https://www.tvreport.co.kr/entertainment/article/1099333/",
+        "title": "전현무, KBS 대상 2연패 도전…'2026 KBS 연예대상' 7파전 개막 [공식]",
+        "url": "https://www.tvreport.co.kr/entertainment/article/1099585/",
         "src": "tvreport.co.kr"
       },
       {
-        "title": "황재균, 이혼 언급에 숙연 \"유명 연예인 사로잡은 입담\"",
-        "url": "https://www.newsis.com/view/NISX20261217_0003912765",
-        "src": "newsis.com"
+        "title": "\"가장 자신없던 편집실 개그…'이런 선택을 해버려' 터질 줄 몰라\" [인터...",
+        "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528448",
+        "src": "enews.imbc.com"
       },
       {
-        "title": "이하정 여주시의원, 제2차 정례회 본회의서 ‘여주세종문화관광재단’...",
-        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161712264320669",
-        "src": "dnews.co.kr"
+        "title": "故종현, 어느새 9주기…샤이니도 \"늘 당신을 사랑합니다\"",
+        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025718",
+        "src": "spotvnews.co.kr"
+      },
+      {
+        "title": "배우 김지원이 63억원에 산 논현동 빌딩, 현 시세는 얼마?",
+        "url": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121800955.html",
+        "src": "realty.chosun.com"
       }
     ],
     "sports": [
       {
-        "title": "제네시스 G80 하이브리드 6880만원에 출시…한 번 주유로 1029㎞, 가솔린...",
-        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637071",
-        "src": "cbci.co.kr"
+        "title": "장나라는 XC90, 김혜윤은 EX30…볼보코리아, '굿파트너2'에 차량 지원",
+        "url": "https://www.fnnews.com/news/202612180916099790",
+        "src": "fnnews.com"
       },
       {
-        "title": "펄어비스 ‘도깨비’ 베일 벗는다…한국의 일상 담은 오픈월드로 글로...",
-        "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/17/2026121780068.html",
-        "src": "dizzotv.com"
+        "title": "소아병동서 사인회 연 KT 고영표 “건강한 모습으로 야구장 찾길”",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02509206645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "src": "edaily.co.kr"
       },
       {
-        "title": "위버스, 필리핀·태국 이어 인도까지 입점 확대",
-        "url": "https://enter.etoday.co.kr/news/view/306818",
-        "src": "enter.etoday.co.kr"
+        "title": "새해 러닝 기록 도전 앞두고… 미즈노, 96g 한정판 'HYPERWARP 96' 국내 첫...",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1818349",
+        "src": "kr.aving.net"
       },
       {
-        "title": "[지금 구청은] 강동구, 올해 하반기 특별교부세 56억원 확보",
-        "url": "https://biz.heraldcorp.com/article/10972545?ref=naver",
-        "src": "biz.heraldcorp.com"
+        "title": "대체 어떤 정신력이길래…다리 수술 한 달 만에 암 수술까지, 42세 '스키...",
+        "url": "https://mhnse.com/news/articleView.html?idxno=1741382",
+        "src": "mhnse.com"
       },
       {
-        "title": "홍성군, 내년도 예산·기금 9732억원 확정",
-        "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724940",
-        "src": "newsfreezone.co.kr"
+        "title": "잘못된 부성애인가…33승 무패 복싱 챔피언의 아버지, 상대 선수 훈련장...",
+        "url": "https://mhnse.com/news/articleView.html?idxno=1741384",
+        "src": "mhnse.com"
       },
       {
-        "title": "챔스 2연패에 또 한 번 '2년 연속 우승'… PSG 엔리케 감독, 인터컨티넨...",
-        "url": "https://www.besteleven.com/news/articleView.html?idxno=314963",
-        "src": "besteleven.com"
+        "title": "현대차, 커스터머 GT 레이싱 진출...\"경주차 개발\"",
+        "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142917",
+        "src": "newslock.co.kr"
       },
       {
-        "title": "제네시스 ‘G80 하이브리드’ 출격…더 강해진 출력에 연비까지 잡았다",
-        "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/17/2026121780062.html",
-        "src": "dizzotv.com"
+        "title": "권상우 아들은 뉴욕대→남희석 딸은 서울대·이대 동시 합격…★들 자식...",
+        "url": "http://www.stoo.com/article.php?aid=110428294183",
+        "src": "stoo.com"
       },
       {
-        "title": "신세계백화점 강남점, 국내 최초 연매출 4조원 돌파…英 헤러즈에 견줄...",
-        "url": "https://www.seoultimes.news/news/article.html?no=2000103652",
-        "src": "seoultimes.news"
-      },
-      {
-        "title": "더 시에나, 골프존카운티에 가족 레저 사업 접목 검토",
-        "url": "https://www.vegannews.co.kr/news/article.html?no=424032",
-        "src": "vegannews.co.kr"
+        "title": "현대차, ‘더 뉴 싼타페’ 계약 개시…가솔린 3856만원·하이브리드 431...",
+        "url": "https://www.socialvalue.kr/news/view/1065576348954844",
+        "src": "socialvalue.kr"
       }
     ]
   },
